@@ -148,7 +148,7 @@ Five visualizations were created using Matplotlib and Pandas, based on the clean
 
 **1. Delivery Duration Distribution — Histogram**
 
-File: [`01_delivery_duration_distribution.png`](https://github.com/belguerouidoua-db/food-delivery-data-analysis/blob/main/visualizations/01_delivery_duration_distribution.png)
+File: [`01_delivery_duration_distribution.png`](https://github.com/belguerouidouaa-db/food-delivery-data-analysis/blob/main/visualizations/01_delivery_duration_distribution.png)
 
 - Displays the distribution of delivery durations across the dataset.
 - Most delivery durations are concentrated approximately between 19 and 30 minutes.
@@ -156,7 +156,7 @@ File: [`01_delivery_duration_distribution.png`](https://github.com/belguerouidou
 
 **2. Traffic Comparison — Bar Chart**
 
-File: [`02_traffic_comparison.png`](https://github.com/belguerouidoua-db/food-delivery-data-analysis/blob/main/visualizations/02_traffic_comparison.png)
+File: [`02_traffic_comparison.png`](https://github.com/belguerouidouaa-db/food-delivery-data-analysis/blob/main/visualizations/02_traffic_comparison.png)
 
 - Compares median delivery duration across traffic categories.
 - Jam traffic has the highest median delivery duration (31 minutes), while Low traffic has the lowest (20 minutes).
@@ -180,7 +180,7 @@ File: [`04_distance_vs_duration.png`](https://github.com/belguerouidoua-db/food-
 
 **5. Vehicle Comparison — Box Plot**
 
-File: [`05_vehicle_comparison.png`](https://github.com/belguerouidoua-db/food-delivery-data-analysis/blob/main/visualizations/05_vehicle_comparison.png)
+File: [`05_vehicle_comparison.png`](https://github.com/belguerouidouaa-db/food-delivery-data-analysis/blob/main/visualizations/05_vehicle_comparison.png)
 
 - Compares delivery-duration distributions across vehicle categories using medians, interquartile ranges, whiskers, and outliers.
 - Motorcycles and bicycles have median delivery durations of approximately 26 minutes, while scooters and electric scooters have medians of approximately 24 minutes.
@@ -397,7 +397,7 @@ Several limitations were encountered throughout the project and should be consid
 
 **3. Geographical and Time-Related Limitations**
 
-- Some restaurant coordinates were missing or contained unusual values.
+- Some restaurant coordinates contained zero or unusual values, which were flagged during data cleaning.
 - Certain delivery coordinate pairs were considered suspicious and excluded from the distance analysis.
 - Converting negative restaurant coordinates into absolute values in Scenario B was an analytical assumption, not a verified geographical correction.
 - Some time values were recorded in decimal formats and were not converted without sufficient documentation.
@@ -448,5 +448,5 @@ The original dataset is not included in the repository unless redistribution is 
 
 ## Repository
 
-[Food Delivery Data Analysis — GitHub](https://github.com/belguerouidoua-db/food-delivery-data-analysis)
+[Food Delivery Data Analysis — GitHub](https://github.com/belguerouidouaa-db/food-delivery-data-analysis)
 
