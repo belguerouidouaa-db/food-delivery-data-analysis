@@ -172,7 +172,7 @@ File: [`03_weather_comparison.png`](https://github.com/belguerouidouaa-db/food-d
 
 **4. Distance vs. Delivery Duration — Scatter Plot**
 
-File: [`04_distance_vs_duration.png`](https://github.com/belguerouidoua-db/food-delivery-data-analysis/blob/main/visualizations/04_distance_vs_duration.png)
+File: [`04_distance_vs_duration.png`](https://github.com/belguerouidouaa-db/food-delivery-data-analysis/blob/main/visualizations/04_distance_vs_duration.png)
 
 - Examines the relationship between calculated delivery distance and delivery duration.
 - The Pearson correlation coefficient is approximately 0.3205, indicating a positive association between distance and delivery duration.
