@@ -164,7 +164,7 @@ File: [`02_traffic_comparison.png`](https://github.com/belguerouidouaa-db/food-d
 
 **3. Weather Comparison — Bar Chart**
 
-File: [`03_weather_comparison.png`](https://github.com/belguerouidoua-db/food-delivery-data-analysis/blob/main/visualizations/03_weather_comparison.png)
+File: [`03_weather_comparison.png`](https://github.com/belguerouidouaa-db/food-delivery-data-analysis/blob/main/visualizations/03_weather_comparison.png)
 
 - Compares average delivery duration across weather conditions.
 - Cloudy and Fog conditions show the highest average delivery durations, at approximately 28.9 minutes.
